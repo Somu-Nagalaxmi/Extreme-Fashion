@@ -1,0 +1,98 @@
+ body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Heading */
+h1 {
+    color: #e74c3c;
+    margin-top: 40px;
+}
+
+/* Box container (like flowchart cards) */
+.container {
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #27ae60;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #219150;
+}
+
+/* Input fields */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Links like buttons */
+a {
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 5px;
+    background-color: #3498db;
+    color: white;
+}
+
+a:hover {
+    background-color: #2980b9;
+}
+
+/* Different colors (like your diagram) */
+.register-box {
+    border-top: 5px solid #2ecc71;
+}
+
+.login-box {
+    border-top: 5px solid #f1c40f;
+}
+
+ .verify-box {
+    border-top: 8px solid #facc15;
+}
+
+.product-box {
+    border-top: 5px solid #e74c3c;
+}
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product-card {
+    width: 200px;
+    margin: 15px;
+    padding: 15px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 5px;
+}
